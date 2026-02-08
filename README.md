@@ -33,7 +33,7 @@ Installation
 
 Clone the repository:
 ```
-git clone [https://github.com/edoajg/geoAntenna.git](https://github.com/edoajg/geoAntenna.git)
+git clone https://github.com/edoajg/geoAntenna.git
 ```
 
 Open the project:
